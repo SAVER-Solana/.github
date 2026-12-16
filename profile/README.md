@@ -1,24 +1,24 @@
 # SOLSAVER
 
-**Find and reclaim forgotten SOL on Solana.** [solsaver.site](https://solsaver.site)
+**Find and recover forgotten SOL on Solana.** [solsaver.site](https://solsaver.site)
 
-Every Solana wallet that has held a token keeps SOL locked in token accounts as rent, and much
-of it is forgotten: empty accounts, excess rent after the network's rent reductions, old stake,
-nonce accounts and more. SOLSAVER finds it and gives it back.
+SOLSAVER helps Solana users discover and recover SOL from eligible accounts: empty token
+accounts, excess rent after the network's rent reductions, creator fees, old stake, nonce
+accounts and other supported sources.
 
-- **Read-only scans.** Paste an address and see what can be recovered. No signature, no connection needed.
-- **You approve everything.** Each recovery is simulated first and signed in your own wallet. We never ask for a seed phrase or private key.
-- **Fees inside the transaction.** The service share is shown before you sign and taken in the same transaction, so you never pay up front.
-- **Large wallets.** Bots and market makers with thousands of accounts can claim everything with one command, signed on their own computer.
+- **Scan without connecting.** Paste any public Solana address and see what is recoverable. No wallet connection, no signature.
+- **Review before you sign.** Every recovery is simulated first and shows its amounts and fees. You approve it in your own wallet. We never ask for a seed phrase or private key.
+- **Fees inside the transaction.** The service share is shown before you sign and taken in the same transaction, so nothing is paid up front.
+- **For operators.** If you manage thousands of token accounts, our open-source client supports locally signed bulk recovery of eligible empty accounts and excess rent.
 
 ## Repositories
 
 | Repository | What it is |
 | --- | --- |
-| [solsaver-cli](https://github.com/SAVER-Solana/solsaver-cli) | The open-source bulk claim client. It signs locally and checks every transaction against your own RPC before it signs. Built and released by GitHub Actions with signed build provenance. |
+| [solsaver-cli](https://github.com/SAVER-Solana/solsaver-cli) | The open-source bulk claim client (Apache-2.0). It signs on your own computer and checks every transaction against your own RPC before signing. Released by GitHub Actions with signed build provenance and published security tests. |
 
 ## Contact
 
 - Support: support@solsaver.site
 - Community: [t.me/SOLSAVERcommunity](https://t.me/SOLSAVERcommunity)
-- Security reports: support@solsaver.site
+- Security reports: support@solsaver.site, subject "Security"
