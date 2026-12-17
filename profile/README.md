@@ -1,24 +1,31 @@
-# SOLSAVER
+# SOLSAVER — Solana wallet recovery
 
-**Find and recover forgotten SOL on Solana.** [solsaver.site](https://solsaver.site)
+Find forgotten SOL, reclaim Solana account rent and recover eligible balances from old trading activity.
 
-SOLSAVER helps Solana users discover and recover SOL from eligible accounts: empty token
-accounts, excess rent after the network's rent reductions, creator fees, old stake, nonce
-accounts and other supported sources.
+[Scan a Solana address](https://solsaver.site) · [Bulk recovery guide](https://solsaver.site/guides/solana-bulk-claim-cli) · [Open-source CLI](https://github.com/SAVER-Solana/solsaver-cli)
 
-- **Scan without connecting.** Paste any public Solana address and see what is recoverable. No wallet connection, no signature.
-- **Review before you sign.** Every recovery is simulated first and shows its amounts and fees. You approve it in your own wallet. We never ask for a seed phrase or private key.
-- **Fees inside the transaction.** The service share is shown before you sign and taken in the same transaction, so nothing is paid up front.
-- **For operators.** If you manage thousands of token accounts, our open-source client supports locally signed bulk recovery of eligible empty accounts and excess rent.
+SOLSAVER helps Solana traders, developers, token creators and wallet operators discover recoverable SOL across empty token accounts, excess rent, creator fees, staking accounts, durable nonce accounts, NFT bids and liquidity positions. Supported actions depend on current account state and authority.
 
-## Repositories
+## Two ways to recover SOL
 
-| Repository | What it is |
+| Web app | Command-line client |
 | --- | --- |
-| [solsaver-cli](https://github.com/SAVER-Solana/solsaver-cli) | The open-source bulk claim client (Apache-2.0). It signs on your own computer and checks every transaction against your own RPC before signing. Released by GitHub Actions with signed build provenance and published security tests. |
+| Scan any public Solana address, review the findings and approve supported recovery transactions in your connected wallet. | Bulk cleanup of eligible empty token accounts and excess rent for traders, bots and market makers who already use local Solana keypair files. |
+| [Scan and recover SOL](https://solsaver.site) | [solsaver-cli](https://github.com/SAVER-Solana/solsaver-cli) · [Latest release](https://github.com/SAVER-Solana/solsaver-cli/releases/latest) |
 
-## Contact
+Scanning is free and requires no signature. Recovery fees and estimated proceeds are shown before approval. The CLI verifies transactions using your chosen RPC and signs on your own computer. Never share a seed phrase or export a browser wallet key just to use the CLI.
 
-- Support: support@solsaver.site
-- Community: [t.me/SOLSAVERcommunity](https://t.me/SOLSAVERcommunity)
-- Security reports: support@solsaver.site, subject "Security"
+## Open-source Solana tooling
+
+[**solsaver-cli**](https://github.com/SAVER-Solana/solsaver-cli) is the Apache-2.0 licensed bulk token account cleanup and SOL rent recovery client. It supports transaction validation, simulation, local signing, resumable jobs and JSON output for scripts. Releases include SHA-256 checksums and signed GitHub build provenance.
+
+- [CLI documentation and security model](https://github.com/SAVER-Solana/solsaver-cli#readme)
+- [Security reporting](https://github.com/SAVER-Solana/solsaver-cli/blob/main/SECURITY.md)
+- [Solana recovery guides](https://solsaver.site/guides)
+
+## Connect with SOLSAVER
+
+- Website – [solsaver.site](https://solsaver.site)
+- X – [@solana_saver](https://x.com/solana_saver)
+- Telegram – [SOLSAVER community](https://t.me/SOLSAVERcommunity)
+- Support and security reports – [support@solsaver.site](mailto:support@solsaver.site) (use the subject "Security" for vulnerability reports)
