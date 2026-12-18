@@ -13,7 +13,7 @@ SOLSAVER helps Solana traders, developers, token creators and wallet operators d
 | Scan any public Solana address, review the findings and approve supported recovery transactions in your connected wallet. | Bulk cleanup of eligible empty token accounts and excess rent for traders, bots and market makers who already use local Solana keypair files. |
 | [Scan and recover SOL](https://solsaver.site) | [solsaver-cli](https://github.com/SAVER-Solana/solsaver-cli) · [Latest release](https://github.com/SAVER-Solana/solsaver-cli/releases/latest) |
 
-Scanning is free and requires no signature. Recovery fees and estimated proceeds are shown before approval. The CLI verifies transactions using your chosen RPC and signs on your own computer. Never share a seed phrase or export a browser wallet key just to use the CLI.
+Scanning is free and requires no signature. Recovery fees and estimated proceeds are shown before approval. Large wallets that claim with the CLI pay a simple volume rate that falls as they recover more; see [the pricing and examples](https://github.com/SAVER-Solana/solsaver-cli#fees). The CLI verifies transactions using your chosen RPC and signs on your own computer. Never share a seed phrase or export a browser wallet key just to use the CLI.
 
 ## Open-source Solana tooling
 
