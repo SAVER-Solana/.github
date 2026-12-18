@@ -2,11 +2,17 @@
 
 # The Forgotten SOL Report
 
-**Study design · 18 December 2026 · SOLSAVER Research**
+**SOLSAVER Research · Monthly on-chain snapshots**
+
+## Published editions
+
+- [December 2026 — 1,000-address snapshot, results and data](./2026-12/README.md) — 18 December 2026
+
+## Original study design · 18 December 2026
 
 A wallet can show zero tokens and still have SOL in the account that held them. [Solana's token documentation](https://solana.com/docs/tokens/basics/close-account) explains how closing an eligible account returns its lamports to a destination account.
 
-**How often do we find this, and how much SOL is involved?** We are publishing the method before the first measurement. The dots above show the planned sample. No observed balances or recovery outcomes are reported here.
+**How often do we find this, and how much SOL is involved?** The original method was published before the first measurement. The dots above show the planned sample; measured results are in the edition linked above.
 
 ## What counts
 

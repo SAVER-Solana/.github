@@ -1,0 +1,92 @@
+{
+  "month": "2026-12",
+  "window": [
+    "2026-12-18T12:34:14.000Z",
+    "2026-12-18T14:45:35.000Z"
+  ],
+  "started": "2026-12-18T12:34:25.998Z",
+  "finished": "2026-12-18T14:50:36.383Z",
+  "excludedIncomplete": 1,
+  "table": [
+    {
+      "group": "All",
+      "n": 1000,
+      "hits": 803,
+      "percent": "80.3",
+      "empty_accounts": 743260,
+      "empty_SOL": "1140.338704915",
+      "excess_SOL": "66.593065737",
+      "gross_SOL": "1206.931770652",
+      "mean_SOL": "1.206931771",
+      "median_SOL": "0.004926868",
+      "largest_SOL": "183.358535309",
+      "above_1_SOL": 70,
+      "above_10_SOL": 24,
+      "zero_balance_with_findings": 6
+    },
+    {
+      "group": "Pump.fun",
+      "n": 250,
+      "hits": 189,
+      "percent": "75.6",
+      "empty_accounts": 125744,
+      "empty_SOL": "132.760988504",
+      "excess_SOL": "6.407658696",
+      "gross_SOL": "139.168647200",
+      "mean_SOL": "0.556674589",
+      "median_SOL": "0.006132363",
+      "largest_SOL": "20.725466390",
+      "above_1_SOL": 13,
+      "above_10_SOL": 5,
+      "zero_balance_with_findings": 3
+    },
+    {
+      "group": "Raydium CPMM",
+      "n": 250,
+      "hits": 234,
+      "percent": "93.6",
+      "empty_accounts": 280112,
+      "empty_SOL": "424.123529159",
+      "excess_SOL": "31.858888424",
+      "gross_SOL": "455.982417583",
+      "mean_SOL": "1.823929670",
+      "median_SOL": "0.008043018",
+      "largest_SOL": "143.025456394",
+      "above_1_SOL": 31,
+      "above_10_SOL": 9,
+      "zero_balance_with_findings": 1
+    },
+    {
+      "group": "Jupiter v6",
+      "n": 250,
+      "hits": 219,
+      "percent": "87.6",
+      "empty_accounts": 324042,
+      "empty_SOL": "559.972646674",
+      "excess_SOL": "27.383861601",
+      "gross_SOL": "587.356508275",
+      "mean_SOL": "2.349426033",
+      "median_SOL": "0.014206963",
+      "largest_SOL": "183.358535309",
+      "above_1_SOL": 25,
+      "above_10_SOL": 9,
+      "zero_balance_with_findings": 2
+    },
+    {
+      "group": "PumpSwap",
+      "n": 250,
+      "hits": 161,
+      "percent": "64.4",
+      "empty_accounts": 13362,
+      "empty_SOL": "23.481540578",
+      "excess_SOL": "0.942657016",
+      "gross_SOL": "24.424197594",
+      "mean_SOL": "0.097696790",
+      "median_SOL": "0.001513840",
+      "largest_SOL": "22.313239736",
+      "above_1_SOL": 1,
+      "above_10_SOL": 1,
+      "zero_balance_with_findings": 0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+The Forgotten SOL Report, 2026-12. 80.3% of 1,000 sampled fee payers had positive estimated refunds, totaling 1,206.93 SOL before fees. Breakdown: Pump.fun 189 of 250, Raydium CPMM 234 of 250, Jupiter v6 219 of 250, PumpSwap 161 of 250. These are estimates from recent activity, not all Solana wallets.

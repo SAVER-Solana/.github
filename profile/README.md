@@ -23,6 +23,10 @@ Scanning is free and requires no signature. Recovery fees and estimated proceeds
 - [Security reporting](https://github.com/SAVER-Solana/solsaver-cli/blob/main/SECURITY.md)
 - [Solana recovery guides](https://solsaver.site/guides)
 
+## SOLSAVER Research
+
+[The Forgotten SOL Report — December 2026](https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12) provides an on-chain snapshot across 1,000 unique Solana fee payers, with aggregate CSV/JSON data, methodology and limitations. Findings describe potential gross refunds, not completed recoveries.
+
 ## Connect with SOLSAVER
 
 - Website – [solsaver.site](https://solsaver.site)

@@ -1,0 +1,6 @@
+1,000 Solana addresses. 1,206.93 SOL in potential token-account refunds.
+
+803 had findings. The median across all 1,000 was just 0.00493 SOL.
+
+Our first Forgotten SOL Report covers Pump.fun, Raydium, Jupiter and PumpSwap. Estimates before fees.
+https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12
