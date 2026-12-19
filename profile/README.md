@@ -17,6 +17,8 @@ Scanning is free and requires no signature. Recovery fees and estimated proceeds
 
 ## Open-source Solana tooling
 
+[**solsaver-sdk**](https://github.com/SAVER-Solana/solsaver-sdk) lets Node.js developers check public Solana addresses for potential rent refunds, summarize exported reports offline and open a private one-time link for wallet review. Includes TypeScript definitions and examples.
+
 [**solsaver-cli**](https://github.com/SAVER-Solana/solsaver-cli) is the Apache-2.0 licensed bulk token account cleanup and SOL rent recovery client. It supports transaction validation, simulation, local signing, resumable jobs and JSON output for scripts. Releases include SHA-256 checksums and signed GitHub build provenance.
 
 - [CLI documentation and security model](https://github.com/SAVER-Solana/solsaver-cli#readme)
