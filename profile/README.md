@@ -2,7 +2,7 @@
 
 Find forgotten SOL, reclaim Solana account rent and recover eligible balances from old trading activity.
 
-[Scan a Solana address](https://solsaver.site) · [Bulk recovery guide](https://solsaver.site/guides/solana-bulk-claim-cli) · [Open-source CLI](https://github.com/SAVER-Solana/solsaver-cli)
+[Scan a Solana address](https://solsaver.site) · [Developer quickstart](https://solsaver.site/developer) · [Bulk recovery guide](https://solsaver.site/guides/solana-bulk-claim-cli) · [Open-source CLI](https://github.com/SAVER-Solana/solsaver-cli)
 
 SOLSAVER helps Solana traders, developers, token creators and wallet operators discover recoverable SOL across empty token accounts, excess rent, creator fees, staking accounts, durable nonce accounts, NFT bids and liquidity positions. Supported actions depend on current account state and authority.
 
