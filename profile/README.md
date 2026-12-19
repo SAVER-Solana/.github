@@ -27,6 +27,8 @@ Scanning is free and requires no signature. Recovery fees and estimated proceeds
 
 [The Forgotten SOL Report — December 2026](https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12) provides an on-chain snapshot across 1,000 unique Solana fee payers, with aggregate CSV/JSON data, methodology and limitations. Findings describe potential gross refunds, not completed recoveries.
 
+[The Zero-SOL Wallet Study — 19 December 2026](https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12-zero-sol) examines 10,000 historical fee-payer addresses with zero native SOL. In this cohort, 29.04% had positive potential token-account refunds totaling 166.34 SOL before fees. Includes aggregate data, methodology and limitations.
+
 ## Connect with SOLSAVER
 
 - Website – [solsaver.site](https://solsaver.site)

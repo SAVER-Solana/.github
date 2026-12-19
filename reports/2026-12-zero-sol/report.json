@@ -1,0 +1,42 @@
+{
+  "study": "The Zero-SOL Wallet Study",
+  "date": "2026-12-19",
+  "network": "mainnet",
+  "started_utc": "2026-12-19T10:01:49.414Z",
+  "finished_utc": "2026-12-19T12:20:14.228Z",
+  "source_slots": {
+    "first": 400000000,
+    "last": 405407122,
+    "step": 53011,
+    "count": 103
+  },
+  "finalized_read_slots": {
+    "min": 483361401,
+    "max": 483399743
+  },
+  "sample": {
+    "addresses": 10000,
+    "positive": 2904,
+    "none": 7096,
+    "positive_percent": 29.04,
+    "empty_accounts_addresses": 1284,
+    "excess_rent_addresses": 2514,
+    "both_addresses": 894,
+    "eligible_empty_accounts": 53413
+  },
+  "estimates_lamports": {
+    "gross": 166336593747,
+    "empty": 108665711879,
+    "excess": 57670881868,
+    "median_all": 0,
+    "median_positive": 2613460,
+    "largest": 6942354246,
+    "top_ten": 49618781016
+  },
+  "cumulative_thresholds": {
+    "at_least_0_01_SOL": 694,
+    "at_least_0_1_SOL": 171,
+    "at_least_1_SOL": 36
+  },
+  "notes": "Gross estimates before fees; historical fee-payer cohort with zero native SOL before and after inspection; not a representative sample; no claims executed."
+}

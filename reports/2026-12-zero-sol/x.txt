@@ -1,0 +1,7 @@
+Zero SOL on the balance does not necessarily mean zero SOL in the accounts.
+
+We checked 10,000 historical Solana fee payers with zero native SOL.
+
+2,904 (29.04%) had potential token-account refunds totaling 166.34 SOL before fees.
+
+Full study: https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12-zero-sol

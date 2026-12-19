@@ -1,0 +1,1 @@
+SOLSAVER Research, The Zero-SOL Wallet Study, 19 December 2026. Of 10,000 sampled historical Solana fee-payer addresses with zero native SOL, 2,904 (29.04%) had positive estimates. Total potential gross recovery: 166.34 SOL before fees. 694 had at least 0.01 SOL, 171 at least 0.1 SOL, and 36 at least 1 SOL. The sample is not representative of all Solana wallets.

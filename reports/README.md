@@ -6,6 +6,7 @@
 
 ## Published editions
 
+- [The Zero-SOL Wallet Study — 10,000-address snapshot, results and data](./2026-12-zero-sol/README.md) — 19 December 2026
 - [December 2026 — 1,000-address snapshot, results and data](./2026-12/README.md) — 18 December 2026
 
 ## Original study design · 18 December 2026
