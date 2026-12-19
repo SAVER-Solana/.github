@@ -19,6 +19,12 @@ Scanning is free and requires no signature. Recovery fees and estimated proceeds
 
 [**solsaver-sdk**](https://github.com/SAVER-Solana/solsaver-sdk) brings quick and full Solana wallet scans to Node.js and TypeScript. Open a private review link for a wallet owner or [prepare a bulk recovery](https://github.com/SAVER-Solana/solsaver-sdk#quote-a-bulk-recovery) for an eligible trading wallet. Optional execution uses the local CLI, an operator-approved account list and a service fee cap.
 
+Install the SDK from [npm](https://www.npmjs.com/package/solsaver-sdk):
+
+```sh
+npm install solsaver-sdk
+```
+
 [**solsaver-cli**](https://github.com/SAVER-Solana/solsaver-cli) is the Apache-2.0 licensed bulk token account cleanup and SOL rent recovery client. It supports transaction validation, simulation, local signing, resumable jobs and JSON output for scripts. Releases include SHA-256 checksums and signed GitHub build provenance.
 
 - [CLI documentation and security model](https://github.com/SAVER-Solana/solsaver-cli#readme)
