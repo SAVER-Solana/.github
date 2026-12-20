@@ -6,7 +6,9 @@ Find forgotten SOL, reclaim Solana account rent and recover eligible balances fr
 
 SOLSAVER helps Solana traders, developers, token creators and wallet operators discover recoverable SOL across empty token accounts, excess rent, creator fees, staking accounts, durable nonce accounts, NFT bids and liquidity positions. Supported actions depend on current account state and authority.
 
-## Two ways to recover SOL
+## Choose a recovery route
+
+[Portfolio](https://solsaver.site/portfolio) compares up to 25 public addresses. [Watch](https://solsaver.site/watch) checks for increases in estimated rent while the browser tab stays open.
 
 | Web app | Command-line client |
 | --- | --- |
@@ -36,6 +38,12 @@ npm install solsaver-sdk
 [The Forgotten SOL Report — December 2026](https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12) provides an on-chain snapshot across 1,000 unique Solana fee payers, with aggregate CSV/JSON data, methodology and limitations. Findings describe potential gross refunds, not completed recoveries.
 
 [The Zero-SOL Wallet Study — 19 December 2026](https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12-zero-sol) examines 10,000 historical fee-payer addresses with zero native SOL. In this cohort, 29.04% had positive potential token-account refunds totaling 166.34 SOL before fees. Includes aggregate data, methodology and limitations.
+
+## Build with SOLSAVER
+
+- [Partner pilot](https://solsaver.site/partners) and [button builder](https://solsaver.site/embed) for communities and trading dashboards. Attribution is available without a payout commitment.
+- [Operator tools](https://github.com/SAVER-Solana/solsaver-sdk/tree/main/tools) for scheduling, a private Telegram bot, Python and local MCP. These tools are read-only.
+- [Research](https://solsaver.site/research) includes the sample designs, limitations and data downloads.
 
 ## Connect with SOLSAVER
 
