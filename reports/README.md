@@ -45,3 +45,7 @@ This is a snapshot of recent program activity. Frequent traders are more likely 
 Completed editions will include a readable summary, CSV and JSON. We publish aggregate figures only.
 
 [Solana token account reference](https://solana.com/docs/tokens/basics/close-account) · [SOLSAVER](https://solsaver.site/)
+
+## Check the December numbers
+
+Run `node scripts/verify-reports.mjs` from the repository root. The [offline checks](../scripts/verify-reports.mjs) compare CSV and JSON values, sum protocol groups in integer lamports and account for overlapping findings in the Zero-SOL study. This checks internal consistency only. It does not repeat historical blockchain reads or establish how much SOL anyone claimed.
