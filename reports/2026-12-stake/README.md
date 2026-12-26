@@ -2,6 +2,8 @@
 
 **25 December 2026 · Solana mainnet · Completed census · epoch 1124**
 
+Read it online: [solsaver.site/research/unwithdrawn-stake](https://solsaver.site/research/unwithdrawn-stake)
+
 ## Key finding
 At epoch 1124, **220,090 stake accounts** had been deactivated at least 60 epochs earlier and still held their SOL. Together they held **1,830,282 SOL**, controlled by **129,829 withdraw keys**. Stake that has been deactivated earns nothing; it waits until its owner withdraws it.
 
