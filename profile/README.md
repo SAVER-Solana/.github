@@ -12,7 +12,7 @@ SOLSAVER helps Solana traders, developers, token creators and wallet operators d
 
 | Web app | Command-line client |
 | --- | --- |
-| Scan any public Solana address, review the findings and approve supported recovery transactions in your connected wallet. | Bulk cleanup of eligible empty token accounts and excess rent for traders, bots and market makers who already use local Solana keypair files. |
+| Scan any public Solana address, review the findings and approve supported recovery transactions in your connected wallet. | Bulk cleanup of eligible empty token accounts and excess rent, plus deactivated stake and old program-deploy buffers, for traders, bots, developers and market makers who already use local Solana keypair files. |
 | [Scan and recover SOL](https://solsaver.site) | [solsaver-cli](https://github.com/SAVER-Solana/solsaver-cli) · [Latest release](https://github.com/SAVER-Solana/solsaver-cli/releases/latest) |
 
 Scanning is free and requires no signature. Recovery fees and estimated proceeds are shown before approval. Large wallets that claim with the CLI pay a simple volume rate that falls as they recover more; see [the pricing and examples](https://github.com/SAVER-Solana/solsaver-cli#fees). The CLI verifies transactions using your chosen RPC and signs on your own computer. Never share a seed phrase or export a browser wallet key just to use the CLI.
@@ -43,9 +43,9 @@ npm install solsaver-sdk
 
 ## Build with SOLSAVER
 
-- [Partner pilot](https://solsaver.site/partners) and [button builder](https://solsaver.site/embed) for communities and trading dashboards. Attribution is available without a payout commitment.
+- [Partner program](https://solsaver.site/partners) and [button builder](https://solsaver.site/embed) for communities, trading bots and dashboards. Earn 25% of the SOLSAVER service fee on every claim you send, paid in SOL.
 - [Operator tools](https://github.com/SAVER-Solana/solsaver-sdk/tree/main/tools) for scheduling, a private Telegram bot, Python and local MCP. These tools are read-only.
-- [Research](https://solsaver.site/research) includes the sample designs, limitations and data downloads.
+- [Research](https://solsaver.site/research) includes the study designs, limitations and data downloads.
 
 ## Connect with SOLSAVER
 
