@@ -39,6 +39,8 @@ npm install solsaver-sdk
 
 [The Zero-SOL Wallet Study — 19 December 2026](https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12-zero-sol) examines 10,000 historical fee-payer addresses with zero native SOL. In this cohort, 29.04% had positive potential token-account refunds totaling 166.34 SOL before fees. Includes aggregate data, methodology and limitations.
 
+[The Unwithdrawn Stake Study — 25 December 2026](https://github.com/SAVER-Solana/.github/tree/main/reports/2026-12-stake) counts every stake account on mainnet that was deactivated at least 60 epochs ago and never withdrawn: 220,090 accounts holding 1,830,282 SOL. Aggregates only; no addresses.
+
 ## Build with SOLSAVER
 
 - [Partner pilot](https://solsaver.site/partners) and [button builder](https://solsaver.site/embed) for communities and trading dashboards. Attribution is available without a payout commitment.
