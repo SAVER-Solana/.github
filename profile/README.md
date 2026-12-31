@@ -12,14 +12,14 @@ SOLSAVER helps Solana traders, developers, token creators and wallet operators d
 
 | Web app | Command-line client |
 | --- | --- |
-| Scan any public Solana address, review the findings and approve supported recovery transactions in your connected wallet. | Bulk cleanup of eligible empty token accounts and excess rent, plus deactivated stake and old program-deploy buffers, for traders, bots, developers and market makers who already use local Solana keypair files. |
+| Scan any public Solana address, review the findings and approve supported recovery transactions in your connected wallet. | Bulk cleanup of eligible empty token accounts and excess rent, plus deactivated stake, old program-deploy buffers and eligible loan-free Save deposits, for traders, bots, developers and market makers who already use local Solana keypair files. |
 | [Scan and recover SOL](https://solsaver.site) | [solsaver-cli](https://github.com/SAVER-Solana/solsaver-cli) · [Latest release](https://github.com/SAVER-Solana/solsaver-cli/releases/latest) |
 
 Scanning is free and requires no signature. Recovery fees and estimated proceeds are shown before approval. Large wallets that claim with the CLI pay a simple volume rate that falls as they recover more; see [the pricing and examples](https://github.com/SAVER-Solana/solsaver-cli#fees). The CLI verifies transactions using your chosen RPC and signs on your own computer. Never share a seed phrase or export a browser wallet key just to use the CLI.
 
 ## Open-source Solana tooling
 
-[**solsaver-sdk**](https://github.com/SAVER-Solana/solsaver-sdk) brings quick and full Solana wallet scans to Node.js and TypeScript. Open a private review link for a wallet owner or [prepare a bulk recovery](https://github.com/SAVER-Solana/solsaver-sdk#quote-a-bulk-recovery) for an eligible trading wallet. Optional execution uses the local CLI, an operator-approved account list and a service fee cap.
+[**solsaver-sdk**](https://github.com/SAVER-Solana/solsaver-sdk) brings quick and full Solana wallet scans to Node.js and TypeScript. Open a private review link for a wallet owner or [prepare a bulk recovery](https://github.com/SAVER-Solana/solsaver-sdk#quote-a-bulk-recovery) for an eligible trading wallet. Optional execution uses the local CLI or independently verified local signing, with an explicit account list and a service fee cap. Eligible Save deposits require explicit opt-in.
 
 Install the SDK from [npm](https://www.npmjs.com/package/solsaver-sdk):
 
@@ -43,8 +43,8 @@ npm install solsaver-sdk
 
 ## Build with SOLSAVER
 
-- [Partner program](https://solsaver.site/partners) and [button builder](https://solsaver.site/embed) for communities, trading bots and dashboards. Earn 25% of the SOLSAVER service fee on every claim you send, paid in SOL.
-- [Operator tools](https://github.com/SAVER-Solana/solsaver-sdk/tree/main/tools) for scheduling, a private Telegram bot, Python and local MCP. These tools are read-only.
+- [Partner program](https://solsaver.site/partners) and [button builder](https://solsaver.site/embed) for communities, trading bots and dashboards. Earn 25% of the SOLSAVER service fee on eligible finalized SOL claims you refer, paid in SOL. Token-denominated service fees do not accrue SOL commission.
+- [Operator tools](https://github.com/SAVER-Solana/solsaver-sdk/tree/main/tools) for scheduling, a private Telegram bot, Python and local MCP. Read-only by default; automatic execution requires an explicit bot integration and local authorization.
 - [Research](https://solsaver.site/research) includes the study designs, limitations and data downloads.
 
 ## Connect with SOLSAVER
